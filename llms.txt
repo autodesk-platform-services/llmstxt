@@ -72,16 +72,19 @@ Use the source table below to determine which APS API documentation covers the q
 |---|---|
 | `acc_v1.json` | Autodesk Construction Cloud APIs |
 | `aecdatamodel_v1.json` | AEC Data Model API |
-| `applications_v1.json` | Application Management API |
+| `applications_v2.json` | Application Management API |
 | `bim360_v1.json` | BIM 360 API |
 | `buildingconnected_v2.json` | BuildingConnected & TradeTapp APIs |
+| `content_catalog_v2.json` | Content Catalog |
 | `data_v2.json` | Data Management API |
 | `dataviz_v1.json` | Data Visualization |
 | `design-automation_v3.json` | Automation API |
-| `dx-sdk-beta_v7.2.0.json` | Data Exchange .NET SDK v7.2.0 |
+| `dx-sdk_v8.0.0.json` | Data Exchange .NET SDK v8.0.0 |
 | `fdxgraph_v1.json` | Data Exchange GraphQL |
+| `flow_data_v1.json` | M&E Data Model API (Beta) |
 | `flow_graph_engine_v1.json` | Flow Graph Engine |
 | `forma_v1.json` | Forma API (Beta) |
+| `fusion-operations_v2.json` | Fusion Operations API |
 | `informed-design_v1.json` | Informed Design API (Beta) |
 | `insights_v1.json` | Business Success Plan Reporting API |
 | `mfgdataapi_v3.json` | Manufacturing Data Model API |
@@ -89,9 +92,11 @@ Use the source table below to determine which APS API documentation covers the q
 | `oauth_v2.json` | Authentication API |
 | `parameters_v1.json` | Parameters API |
 | `profile_v2.json` | User Profile API |
+| `reality-capture_v1.json` | Reality Capture API |
 | `ssa_v1.json` | Secure Service Account API |
 | `sustainability_v3.json` | Sustainability Data API |
 | `tandem_v1.json` | Tandem Data |
+| `team_admin_v1.json` | Team Admin API (Beta) |
 | `tokenflex_v1.json` | Token Flex Usage Data API |
 | `vaultdataapi_v2.json` | Vault Data API |
 | `viewer_v7.json` | Viewer |
